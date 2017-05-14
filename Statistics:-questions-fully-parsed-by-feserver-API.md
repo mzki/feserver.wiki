@@ -1,6 +1,6 @@
 [The web site](http://www.fe-siken.com) which serves F.E. questions may contain some images for each question.
 `feserver` don't parse these images. The questions containing images are not fully parsed.
-**How many the questions containing images and do not fully parsed**?
+**How many questions containing images and do not fully parsed**?
 
 I measured the number of the question containing some images and show the result below.
 
