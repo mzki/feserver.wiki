@@ -1,9 +1,15 @@
+## Motivation
+
 [The web site](http://www.fe-siken.com) which serves F.E. questions may contain some images for each question.
 `feserver` don't parse these images. The questions containing images are not fully parsed.
 **How many questions containing images and do not fully parsed**?
 
+## Result
+
 I measured the number of the question containing some images.
 the result is shown below.
+
+* The number of questions with image for each year. 
 
 | year| season| image count| image rate| tech rate| manage rate| strategy rate| err count |
 |  --- | --- | --- | --- | --- | --- | --- |--- |
@@ -46,12 +52,16 @@ the result is shown below.
 | --- | --- | --- | --- | --- | --- |
 |  - | 554/2720| 0.20| 0.13| 0.07| 0.00 |
 
+* The distributions for question segment.  
+
 | segment | questions |	questions with image |	questions without image | rate in questions without image |
 | --- | --- | --- | --- | --- |
 | tech	 | 50 | 10.4 | 39.6 |0.62 |
 | manage | 10 | 5.6  | 4.4  |0.07 |
 | strategy | 20 | 0 | 20 | 0.31 |
 | all | 80 | 16 | 64 | 1 | 
+
+## Conclusion
 
 The result shows:
 
